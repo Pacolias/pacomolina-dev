@@ -93,15 +93,16 @@ export const timeline: TimelineItem[] = [
     },
   },
   {
-    kind: "milestone",
+    kind: "work",
     date: { en: "Oct 2026", es: "Oct 2026" },
     title: {
-      en: "First role as an AI Engineer",
-      es: "Primer puesto como AI Engineer",
+      en: "AI Engineer at Accenture",
+      es: "AI Engineer en Accenture",
     },
     body: {
-      en: "Started in October 2026: full-stack, production software that connects to LLM APIs and agentic AI systems, with AI tooling as part of everyday engineering. Still building in the open on the side: RedCheck, and projects around agents, MCP and safer AI tooling — ShellMate, spotify-mcp, a LangGraph multi-agent planner.",
-      es: "Desde octubre de 2026: software full stack en producción que se conecta a APIs de LLM y a sistemas de IA agéntica, con herramientas de IA como parte del día a día. Y sigo construyendo en público en paralelo: RedCheck y proyectos en torno a agentes, MCP y herramientas de IA más seguras — ShellMate, spotify-mcp, un planificador multiagente con LangGraph.",
+      en: "My first role, since October 2026: full-stack, production software that connects to LLM APIs and agentic AI systems, with AI tooling as part of everyday engineering. Still building in the open on the side: RedCheck, and projects around agents, MCP and safer AI tooling — ShellMate, spotify-mcp, a LangGraph multi-agent planner.",
+      es: "Mi primer puesto, desde octubre de 2026: software full stack en producción que se conecta a APIs de LLM y a sistemas de IA agéntica, con herramientas de IA como parte del día a día. Y sigo construyendo en público en paralelo: RedCheck y proyectos en torno a agentes, MCP y herramientas de IA más seguras — ShellMate, spotify-mcp, un planificador multiagente con LangGraph.",
     },
+    link: { label: { en: "See work", es: "Ver trabajo" }, href: withBase("/work/#accenture") },
   },
 ];

@@ -3,7 +3,7 @@ import { withBase } from "./site";
 
 // The /now page ("what I'm doing now", nownownow.com-style). Update
 // `updated` whenever the content changes — the page shows it.
-export const nowUpdated = "2026-10-21";
+export const nowUpdated = "2026-11-21";
 
 export type NowSection = {
   heading: Localized;
@@ -16,9 +16,10 @@ export const now: NowSection[] = [
     items: [
       {
         text: {
-          en: "My first role, as an AI Engineer since October 2026: full-stack software that connects to LLM APIs and agentic AI systems.",
-          es: "Mi primer puesto, como AI Engineer desde octubre de 2026: software full stack que se conecta a APIs de LLM y a sistemas de IA agéntica.",
+          en: "AI Engineer at Accenture since October 2026, my first role: full-stack software that connects to LLM APIs and agentic AI systems.",
+          es: "AI Engineer en Accenture desde octubre de 2026, mi primer puesto: software full stack que se conecta a APIs de LLM y a sistemas de IA agéntica.",
         },
+        href: withBase("/work/#accenture"),
       },
     ],
   },

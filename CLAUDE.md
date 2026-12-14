@@ -31,7 +31,7 @@ reverse one without asking him first.
 astro dev --background          # dev server (manage: astro dev stop|status|logs)
 npx astro build                 # static build → dist/
 npx astro preview               # serve dist/ on :4321
-npx astro sync && npx tsc --noEmit   # strict type-check (what CI runs)
+npx astro sync && npx -y -p typescript@5 tsc --noEmit -p .   # strict type-check (what CI runs; typescript isn't a dependency)
 ```
 
 There's no unit-test framework. The checks are scripts run against a build

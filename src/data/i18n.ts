@@ -5,12 +5,12 @@ export const dictionary = {
     meta: {
       title: "Paco Molina — AI Engineer",
       description:
-        "Portfolio of Paco Molina, an AI Engineer based in Málaga, Spain. Mathematician and Computer Scientist, and builder of RedCheck, an AI-powered task manager.",
+        "Portfolio of Paco Molina, an AI Engineer at Accenture in Málaga, Spain. Mathematician and Computer Scientist, and builder of RedCheck, an AI-powered task manager.",
     },
     hero: {
       role: "AI Engineer",
       tagline: "Mathematician and Computer Scientist.",
-      availability: "Working as an AI Engineer · Málaga",
+      availability: "AI Engineer at Accenture · Málaga",
     },
     cta: {
       linkedin: "Connect on LinkedIn",
@@ -230,12 +230,12 @@ export const dictionary = {
     meta: {
       title: "Paco Molina — AI Engineer",
       description:
-        "Portfolio de Paco Molina, AI Engineer en Málaga. Matemático e Informático, y creador de RedCheck, un gestor de tareas con IA.",
+        "Portfolio de Paco Molina, AI Engineer en Accenture en Málaga. Matemático e Informático, y creador de RedCheck, un gestor de tareas con IA.",
     },
     hero: {
       role: "AI Engineer",
       tagline: "Matemático e Ingeniero Informático.",
-      availability: "Trabajando como AI Engineer · Málaga",
+      availability: "AI Engineer en Accenture · Málaga",
     },
     cta: {
       linkedin: "Conectar en LinkedIn",

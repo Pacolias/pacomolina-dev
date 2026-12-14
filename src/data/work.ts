@@ -28,6 +28,35 @@ export type Job = {
 
 export const jobs: Job[] = [
   {
+    company: "Accenture",
+    url: "https://www.accenture.com/",
+    logo: withBase("/images/work/accenture.svg"),
+    role: { en: "AI Engineer", es: "AI Engineer" },
+    start: "2026-10",
+    location: { en: "Málaga, Spain · Hybrid", es: "Málaga · Híbrido" },
+    summary: {
+      en: "Part of the team building an enterprise AI platform, taking requirements to working software and integrating it with existing enterprise systems.",
+      es: "Formo parte del equipo que construye una plataforma de IA empresarial, llevando los requisitos a software que funciona e integrándolo con los sistemas existentes de la empresa.",
+    },
+    highlights: [
+      {
+        en: "Enterprise identity integration and role-based access control with Keycloak, including service-to-service communication and automated permission synchronisation.",
+        es: "Integración de identidad corporativa y control de acceso basado en roles con Keycloak, incluida la comunicación entre servicios y la sincronización automática de permisos.",
+      },
+      {
+        en: "Backend services and REST APIs in Python and FastAPI over PostgreSQL, and web interfaces in React and TypeScript.",
+        es: "Servicios backend y APIs REST en Python y FastAPI sobre PostgreSQL, e interfaces web en React y TypeScript.",
+      },
+      {
+        en: "Work across the full delivery cycle, from clarifying requirements and technical design to implementation, testing, integration and troubleshooting in containerised, multi-service environments.",
+        es: "Trabajo en todo el ciclo de entrega: desde aclarar requisitos y el diseño técnico hasta la implementación, las pruebas, la integración y la resolución de problemas en entornos contenerizados con múltiples servicios.",
+      },
+    ],
+    stack: ["Python", "FastAPI", "PostgreSQL", "Keycloak", "React", "TypeScript"],
+    links: [{ label: { en: "accenture.com", es: "accenture.com" }, href: "https://www.accenture.com/" }],
+    photos: [],
+  },
+  {
     company: "RedCheck",
     url: redCheck.websiteUrl,
     logo: withBase("/images/work/redcheck.svg"),
